@@ -223,11 +223,11 @@ importers:
         specifier: 4.4.0
         version: 4.4.0
       hydro-js:
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.4
+        version: 2.3.4
       hydro-js-integrations:
         specifier: 2.2.3
-        version: 2.2.3(hydro-js@2.3.3)
+        version: 2.2.3(hydro-js@2.3.4)
       immer:
         specifier: 11.2.10
         version: 11.2.10
@@ -3238,8 +3238,8 @@ packages:
       playwright:
         optional: true
 
-  hydro-js@2.3.3:
-    resolution: {integrity: sha512-SIzMbuol67+dsbBn0AaBoYdQb4IlvMRfU+BRMA/J3bhlpHpwfIAgkdqmEJ+VK4UgQfRaRUuaCrMb7tLUiLNQVg==}
+  hydro-js@2.3.4:
+    resolution: {integrity: sha512-WWNIA+XpObO8by++htnpQtf6J8ZTHYn2S/3tcBx2npBaze6GtAbYcth3ve6GzwIRBANgKF9gY+56WjUEOOHmpQ==}
 
   hyperid@4.0.0:
     resolution: {integrity: sha512-vjhh0CG44/iGjcNEjebL0BpRDR+C7d1KZ1Yqf92ralTOO5JjZiGHQT0bjDaKuNu1kk3jB+5jGFhNbxkT0wcQmA==}
@@ -8165,12 +8165,12 @@ snapshots:
 
   human-signals@5.0.0: {}
 
-  hydro-js-integrations@2.2.3(hydro-js@2.3.3):
+  hydro-js-integrations@2.2.3(hydro-js@2.3.4):
     dependencies:
       acorn: 8.19.0
       es-module-lexer: 3.0.5
       happy-dom: 21.0.4
-      hydro-js: 2.3.3
+      hydro-js: 2.3.4
       jsdom: 31.0.1
       linkedom: 0.18.15
       magic-string: 1.4.5
@@ -8182,7 +8182,7 @@ snapshots:
       - canvas
       - utf-8-validate
 
-  hydro-js@2.3.3: {}
+  hydro-js@2.3.4: {}
 
   hyperid@4.0.0:
     dependencies:
